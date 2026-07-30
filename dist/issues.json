@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "title": "Login page is not responsive",
+    "description": "The login form overflows on smaller mobile screens.",
+    "status": "Open",
+    "priority": "High",
+    "assignee": "Amit Sharma",
+    "createdAt": "2026-07-20"
+  },
+  {
+    "id": 2,
+    "title": "Navbar overlaps content",
+    "description": "Navigation bar hides page title on scroll.",
+    "status": "In Progress",
+    "priority": "Medium",
+    "assignee": "Priya Singh",
+    "createdAt": "2026-07-18"
+  },
+  {
+    "id": 3,
+    "title": "Profile image not loading",
+    "description": "Broken image appears for new users.",
+    "status": "Resolved",
+    "priority": "Low",
+    "assignee": "Rahul Verma",
+    "createdAt": "2026-07-15"
+  },
+  {
+    "id": 4,
+    "title": "Forgot password email not sent",
+    "description": "Password reset email fails intermittently.",
+    "status": "Open",
+    "priority": "High",
+    "assignee": "Sneha Kapoor",
+    "createdAt": "2026-07-17"
+  },
+  {
+    "id": 5,
+    "title": "Dashboard loading slowly",
+    "description": "Dashboard takes over 5 seconds to load.",
+    "status": "In Progress",
+    "priority": "High",
+    "assignee": "Vikas Mehta",
+    "createdAt": "2026-07-12"
+  },
+  {
+    "id": 6,
+    "title": "Dark mode toggle broken",
+    "description": "Dark mode button doesn't change theme.",
+    "status": "Resolved",
+    "priority": "Medium",
+    "assignee": "Anjali Gupta",
+    "createdAt": "2026-07-19"
+  },
+  {
+    "id": 7,
+    "title": "Footer links incorrect",
+    "description": "Privacy policy link redirects incorrectly.",
+    "status": "Open",
+    "priority": "Low",
+    "assignee": "Mohit Jain",
+    "createdAt": "2026-07-10"
+  },
+  {
+    "id": 8,
+    "title": "Search results duplicated",
+    "description": "Duplicate items appear after multiple searches.",
+    "status": "In Progress",
+    "priority": "High",
+    "assignee": "Riya Sharma",
+    "createdAt": "2026-07-14"
+  },
+  {
+    "id": 9,
+    "title": "Settings page crashes",
+    "description": "Application crashes when opening settings.",
+    "status": "Open",
+    "priority": "High",
+    "assignee": "Arjun Nair",
+    "createdAt": "2026-07-16"
+  },
+  {
+    "id": 10,
+    "title": "Notification badge incorrect",
+    "description": "Unread notification count is inaccurate.",
+    "status": "Resolved",
+    "priority": "Medium",
+    "assignee": "Neha Yadav",
+    "createdAt": "2026-07-13"
+  },
+  {
+    "id": 11,
+    "title": "Sidebar collapses unexpectedly",
+    "description": "Sidebar closes while navigating pages.",
+    "status": "Open",
+    "priority": "Medium",
+    "assignee": "Karan Patel",
+    "createdAt": "2026-07-11"
+  },
+  {
+    "id": 12,
+    "title": "File upload validation missing",
+    "description": "Large files upload without validation.",
+    "status": "In Progress",
+    "priority": "High",
+    "assignee": "Pooja Mishra",
+    "createdAt": "2026-07-21"
+  }
+]
